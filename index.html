@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Винтаж | Секонд-хенд</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="manifest" href="manifest.json">
+
+
+  <link rel="icon" href="icons\icon-32.ico" type="image/x-icon">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!--Навигация-->
+<header class="navbar">
+  <div class="container nav-wrapper">
+    <div class="logo">
+      <i class="fas fa-tshirt"></i> Винтаж
+    </div>
+    <div class="nav-links">
+      <a href="#top">Главная</a>
+      <div class="catalog-dropdown">
+        <a href="#catalog">Каталог <i class="fas fa-chevron-down" style="font-size:12px; margin-left:5px;"></i></a>
+        <div class="dropdown-content">
+          <a href="#catalog"><i class="fas fa-female" style="margin-right:8px;"></i>Платья</a>
+          <a href="#catalog"><i class="fas fa-tshirt" style="margin-right:8px;"></i>Блузки</a>
+          <a href="#catalog"><i class="fas fa-jeans" style="margin-right:8px;"></i>Джинсы</a>
+          <a href="#catalog"><i class="fas fa-jeans" style="margin-right:8px;"></i>Юбки</a>
+          <a href="#catalog"><i class="fas fa-shopping-bag" style="margin-right:8px;"></i>Аксессуары</a>
+        </div>
+      </div>
+      <a href="feedback.php">Отзывы</a>
+      <a href="#about">О нас</a>
+      <a href="#delivery">Доставка</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-register"><i class="fas fa-user-plus"></i> Регистрация</button>
+      <button class="btn-login"><i class="fas fa-sign-in-alt"></i> Вход</button>
+      <span class="cart-icon"><i class="fas fa-shopping-bag"></i></span>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h1>Стиль<span>с историей</span></h1>
+      <p>Уникальные винтажные вещи со всех уголков Европы. Неповторимость, качество и доступные цены.</p>
+      <p style="margin-top:12px; font-weight:400; background: #dccfc0; display:inline-block; padding:6px 20px; border-radius:40px;">
+        <i class="fas fa-tag"></i> Скидка -20% на первый заказ
+      </p>
+    </div>
+    <div class="hero-image" id="secondLife">
+        <i class="fas fa-rotate-left"></i> Вторая жизнь вещей
+    </div>
+  </div>
+</section>
+
+<!-- Каталог-->
+<div class="container" id="catalog">
+  <h2 class="section-title"><i class="fas fa-th-list" style="margin-right:14px;"></i>Каталог</h2>
+  <div class="catalog-grid">
+
+    <!--Платье-->
+    <div class="product-card">
+      <div class="product-img">
+        <img src="images/платьеВ.jpg" alt="Платье винтаж" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Платье винтаж</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Платья</span>
+        <div class="price">4 490 ₽ <small>5 990 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+    <!-- Блузка -->
+    <div class="product-card">
+      <div class="product-img">
+            <img src="images/шифон1.jpg" alt="Блузка шифон" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Блузка шифон</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Блузки</span>
+        <div class="price">2 290 ₽ <small>3 190 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+    <!-- Джинсы -->
+    <div class="product-card">
+      <div class="product-img">
+            <img src="images/джинсыВ.jpg" alt="Джинсы с высокой посадкой" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Джинсы с высокой посадкой</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Джинсы</span>
+        <div class="price">3 290 ₽ <small>4 990 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+    <!-- Платье2 -->
+    <div class="product-card">
+      <div class="product-img">
+            <img src="images/миди1.jpg" alt="Платье-миди" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Платье-миди</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Платья</span>
+        <div class="price">3 890 ₽ <small>4 990 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+     <!-- Блузка2 -->
+    <div class="product-card">
+      <div class="product-img">
+            <img src="images/рюши1.jpg" alt="Блузка с рюшами" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Блузка с рюшами</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Блузки</span>
+        <div class="price">1 690 ₽ <small>2 490 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+    <!-- Джинсы 2 -->
+    <div class="product-card">
+      <div class="product-img">
+            <img src="images/джинсыК.jpg" alt="Джинсы клеш" loading="lazy">
+      </div>
+      <div class="product-info">
+        <h3>Джинсы клеш</h3>
+        <span class="category-tag"><i class="fas fa-tag"></i> Джинсы</span>
+        <div class="price">2 490 ₽ <small>3 690 ₽</small></div>
+        <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+      </div>
+    </div>
+
+    <!--Юбка-->
+    <div class="product-card">
+        <div class="product-img">
+            <img src="images/юбка1.jpg" alt="Юбка ярусная" loading="lazy">
+        </div>
+        <div class="product-info">
+            <h3>Юбка ярусная</h3>
+            <span class="category-tag"><i class="fa fa-tag"></i> Юбки</span>
+            <div class="price">1 890 ₽<small>2 790 ₽</small></div>
+            <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+        </div>
+    </div>
+
+     <!--Серьги-->
+    <div class="product-card">
+        <div class="product-img">
+            <img src="images/серьги2.jpg" alt="Серьги серебро" loading="lazy">
+        </div>
+        <div class="product-info">
+            <h3>Серьги серебро</h3>
+            <span class="category-tag"><i class="fa fa-tag"></i> Аксессуары</span>
+            <div class="price">2 290 ₽<small>3 000 ₽</small></div>
+            <button class="btn-add"><i class="fas fa-cart-plus"></i> В корзину</button>
+        </div>
+    </div>
+  </div>
+</div>
+
+<!-- О нас-->
+<section id="about" class="info-section">
+  <div class="container">
+    <h2 class="section-title"><i class="fas fa-info-circle"></i> О нас</h2>
+    <div class="info-content">
+      <p>Мы безумно влюблённы в винтажную моду. Каждая вещь в нашем магазине проходит тщательный отбор: мы ищем уникальные экземпляры, сохранившие качество и дух времени. Наша цель — дать вторую жизнь красивым вещам и сделать стиль доступным.</p>
+      <p>Мы работаем напрямую с поставщиками из Европы и США, поэтому цены радуют, а ассортимент постоянно обновляется. Присоединяйтесь к нам в путешествии в прошлое — с любовью к деталям!</p>
+    </div>
+  </div>
+</section>
+
+<!-- Доставка -->
+<section id="delivery" class="info-section">
+  <div class="container">
+    <h2 class="section-title"><i class="fas fa-truck"></i> Доставка и оплата</h2>
+    <div class="info-content">
+      <ul>
+        <li><i class="fas fa-check-circle" style="color:#b8946e;"></i> <strong>Самовывоз</strong> — из нашего шоурума в Москве (бесплатно).</li>
+        <li><i class="fas fa-check-circle" style="color:#b8946e;"></i> <strong>Курьер по Москве</strong> — 350 ₽, день в день.</li>
+        <li><i class="fas fa-check-circle" style="color:#b8946e;"></i> <strong>Доставка по России</strong> — Почта России или СДЭК (от 400 ₽, сроки 2–7 дней).</li>
+        <li><i class="fas fa-check-circle" style="color:#b8946e;"></i> <strong>Оплата</strong> — картой онлайн, наличными при получении или переводом.</li>
+      </ul>
+      <p>Все заказы отправляются в течение 24 часов после оформления. Отслеживайте статус в личном кабинете.</p>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div>
+        <h4><i class="fas fa-store-alt"></i> Винтаж</h4>
+        <p>Секонд-хенд с душой. Мы отбираем лучшие вещи из Европы и США.</p>
+        <p style="margin-top:8px;"><i class="fas fa-map-pin" style="color:#b8946e;"></i> Москва, ул. Тверская, 13/2</p>
+      </div>
+      <div>
+        <h4>Каталог</h4>
+        <a href="#catalog"><i class="fas fa-chevron-right" style="font-size:10px;"></i> Платья</a>
+        <a href="#catalog"><i class="fas fa-chevron-right" style="font-size:10px;"></i> Блузки</a>
+        <a href="#catalog"><i class="fas fa-chevron-right" style="font-size:10px;"></i> Джинсы</a>
+        <a href="#catalog"><i class="fas fa-chevron-right" style="font-size:10px;"></i> Юбки</a>
+        <a href="#catalog"><i class="fas fa-chevron-right" style="font-size:10px;"></i> Аксессуары</a>
+      </div>
+      <div>
+        <h4>Информация</h4>
+        <a href="#about">О магазине</a>
+        <a href="#delivery">Доставка и оплата</a>
+        <a href="#">Возврат</a>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p class="contact-item"><i class="fas fa-phone-alt"></i> +7 (989) 189-67-67</p>
+        <p class="contact-item"><i class="fas fa-envelope"></i> info@vintage-second.ru</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-telegram-plane"></i></a>
+          <a href="#"><i class="fab fa-vk"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <i class="fas fa-copyright"></i> 2026 Винтаж Секонд-хенд. Все права защищены.
+    </div>
+  </div>
+</footer>
+
+<!-- Плавающая кнопка обратной связи -->
+<div id="feedbackButton" class="feedback-fab" title="Написать нам">
+  <i class="fas fa-comment-dots"></i>
+</div>
+
+<!-- Модальное окно обратной связи -->
+<div id="feedbackModal" class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <span class="close-btn" data-modal="feedbackModal">&times;</span>
+    <h2><i class="fas fa-comment"></i> Обратная связь</h2>
+    <form id="feedbackForm" novalidate>
+      <div class="text-field">
+        <label for="feedbackName">Ваше имя</label>
+        <input type="text" id="feedbackName" required placeholder="Иван">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="feedbackEmail">Email</label>
+        <input type="email" id="feedbackEmail" required placeholder="example@mail.ru">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="feedbackMessage">Сообщение</label>
+        <textarea id="feedbackMessage" rows="4" required placeholder="Ваш отзыв или вопрос..."></textarea>
+        <div class="text-field__message"></div>
+      </div>
+      <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Отправить</button>
+    </form>
+  </div>
+</div>
+
+<!-- Модалка входа -->
+<div id="loginModal" class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <span class="close-btn" data-modal="loginModal">&times;</span>
+    <h2><i class="fas fa-sign-in-alt"></i> Вход</h2>
+    <form id="loginForm" novalidate>
+      <div class="text-field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required placeholder="example@mail.ru">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="loginPassword">Пароль</label>
+        <input type="password" id="loginPassword" required minlength="6" placeholder="******">
+        <div class="text-field__message"></div>
+      </div>
+      <button type="submit" class="btn-submit">Войти</button>
+    </form>
+  </div>
+</div>
+
+<!-- Модалка регистрации -->
+<div id="registerModal" class="modal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <span class="close-btn" data-modal="registerModal">&times;</span>
+    <h2><i class="fas fa-user-plus"></i> Регистрация</h2>
+    <form id="registerForm" novalidate>
+      <div class="text-field">
+        <label for="regName">Имя</label>
+        <input type="text" id="regName" required placeholder="Иван">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" required placeholder="example@mail.ru">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="regPassword">Пароль</label>
+        <input type="password" id="regPassword" required minlength="6" placeholder="******">
+        <div class="text-field__message"></div>
+      </div>
+      <div class="text-field">
+        <label for="regConfirm">Подтвердите пароль</label>
+        <input type="password" id="regConfirm" required minlength="6" placeholder="******">
+        <div class="text-field__message"></div>
+      </div>
+      <button type="submit" class="btn-submit">Зарегистрироваться</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('SW registered:', reg))
+      .catch(err => console.log('SW registration failed:', err));
+  }
+</script>
+</body>
+</html>
